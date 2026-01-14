@@ -3,7 +3,7 @@
 This repository is a fork of the Coldfront project at [coldfront/coldfront](https://github.com/coldfront/coldfront).
 
 ### repository workflow
-We will use github flow for our repository workflow. the `main` branch will always be deployable and will be the branch that we develop against.
+We will use [github flow](https://docs.github.com/en/get-started/using-github/github-flow) for our repository workflow. the `main` branch will always be deployable and will be the branch that we develop against.
  
 Development work will happen in feature branches that are pulled in to `main` via pull requests. a release will be created once that feature is complete and tested, or once a few features have been completed, as we decide.
  
